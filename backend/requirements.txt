@@ -1,0 +1,12 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+python-dotenv>=1.0
+itsdangerous>=2.2
+groq>=0.11
+qdrant-client[fastembed]>=1.12
+fastembed>=0.4
+sentence-transformers>=3.0
+docling>=2.15
+transformers>=4.44
+pytest>=8.0

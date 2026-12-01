@@ -1,0 +1,33 @@
+query                                                                dense-only        bm25-only     hybrid (RRF)  hybrid + rerank
+What is the correct IV cannula size for a paediatric patient                  1                1                1                1
+What does fault code F-09 on the RadiPro MX-150 mean?                         1                1                1                1
+Infusion pump F-03 error troubleshooting                                      1                1                1                1
+Package rate and pre-auth requirement for ICD-10 I21.4                        6                1                2                1
+Package rate for N17.9 acute kidney injury                                    1                1                1                1
+E11.2 billing package                                                         6                1                1                1
+Standard dose of Piperacillin-Tazobactam                                      2                1                2                2
+Meropenem dose and tier                                                       1                1                1                1
+Vancomycin dosing in renal impairment                                         1                1                1                1
+Critical value for potassium                                                  1                1                1                1
+Troponin I threshold                                                          1                1                1                1
+First-line drug and dose for type 2 diabetes E11                              2                1                1                1
+How many days of casual leave do employees get?                               1                1                1                1
+What is the PF contribution rate?                                             1                1                1                1
+When is an N95 respirator required?                                           -                1                2                1
+Five moments of hand hygiene                                                  1                1                1                1
+Emergency admission pre-authorisation deadline                                1                1                1                1
+BM-500 patient monitor calibration                                            1                1                1                1
+I accidentally pricked myself with a used syringe, what shou                  1                -                2                2
+Which colour bin do blood-soaked dressings go into?                           1                1                1                1
+How do I safely report unethical behaviour without getting p                  3                1                1                1
+Can I take unpaid time off once my paid days are used up?                     1                1                1                1
+How long must I wait before resigning takes effect?                           1                3                1                1
+My insurer turned down a claim, how do I respond?                             1                3                1                1
+
+(rank of first relevant chunk; '-' = not in top-10)
+
+system               Hit@1   Hit@3   MRR@10
+dense-only            0.75    0.88    0.819
+bm25-only             0.88    0.96    0.903
+hybrid (RRF)          0.83    1.00    0.917
+hybrid + rerank       0.92    1.00    0.958
